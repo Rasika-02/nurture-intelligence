@@ -1,0 +1,389 @@
+{
+  "bid_number": {
+    "value": "GEM/2026/B/8300930",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid Number: GEM/2026/B/8300930"
+      }
+    ]
+  },
+  "what_is_being_bought": {
+    "value": "2 surveillance drones (camera drones for watching an area) for Anti Terrorism Squad.",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Surveillance Drone / Unmanned Aerial Vehicle (V2) (Q2)"
+      }
+    ],
+    "note": "Summary written from the item category; the keyword tag 'drone' was not trusted on its own."
+  },
+  "buyer": {
+    "value": "Gujarat / Home Department Gujarat / Anti Terrorism Squad",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Ministry/State Name Gujarat"
+      },
+      {
+        "page": 1,
+        "quote": "Department Name Home Department Gujarat"
+      },
+      {
+        "page": 1,
+        "quote": "Office Name Anti Terrorism Squad"
+      }
+    ],
+    "note": "organisation is 'N/a', so the office name is added."
+  },
+  "bid_end": {
+    "value": "2026-12-12 15:00",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid End Date/Time 12-12-2026 15:00:00"
+      }
+    ],
+    "note": "GeM can auto-extend by 3 days up to 1 time(s) if too few bids arrive, and a corrigendum can change the date; check the live bid."
+  },
+  "quantity_or_contract_period": {
+    "value": 2,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Total Quantity 2"
+      },
+      {
+        "page": 7,
+        "quote": "Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract."
+      }
+    ],
+    "note": "Option clause: the buyer may change this by up to 25%."
+  },
+  "estimated_bid_value_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "The document does not state an estimated bid value."
+  },
+  "emd_amount_inr": {
+    "value": 600000,
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "EMD Amount 600000"
+      }
+    ]
+  },
+  "nurture_emd_exempt": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+      }
+    ],
+    "note": "Nurture is a Udyam-registered micro enterprise and the manufacturer (OEM) of the drone it would offer. [P3, P5]"
+  },
+  "bidder_min_avg_turnover_inr": {
+    "value": 10000000,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 100 Lakh (s)"
+      }
+    ],
+    "note": "Stated as '100 Lakh (s)'."
+  },
+  "oem_min_avg_turnover_inr": {
+    "value": 50000000,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "OEM Average Turnover (Last 3 Years) 500 Lakh (s)"
+      }
+    ],
+    "note": "Stated as '500 Lakh (s)'."
+  },
+  "years_of_experience_required": {
+    "value": 3,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+      }
+    ]
+  },
+  "past_performance_percent": {
+    "value": 50,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Past Performance 50 %"
+      }
+    ]
+  },
+  "mse_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "MSE Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "startup_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Startup Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "local_content_rule": {
+    "value": "Only Class-I and Class-II local suppliers (Make in India order) may bid; Make in India purchase preference: yes.",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "Allow participation only from Class 1/Class 2 local suppliers as per the Public procurement(Preference to Make-in-india) order 2017 date 16.09.2020(as amended and applicable time to time) Yes"
+      },
+      {
+        "page": 3,
+        "quote": "MII Purchase Preference Yes"
+      }
+    ]
+  },
+  "knockout_conditions": [
+    {
+      "condition": "Minimum average annual turnover of the bidder: 100 Lakh (s)",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 100 Lakh (s)"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Needs an average of ₹100 lakh; Nurture's average over FY2023-24, FY2024-25, FY2025-26 (the completed years since incorporation, as the bid allows) is ₹120 lakh. No MSE/startup relaxation in this bid. [P4, P1]"
+    },
+    {
+      "condition": "OEM average turnover (last 3 years): 500 Lakh (s)",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "OEM Average Turnover (Last 3 Years) 500 Lakh (s)"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Nurture is the OEM (it makes the drone), so its own turnover counts: average ₹120 lakh against ₹500 lakh required. No MSE/startup relaxation in this bid. [P4, P5]"
+    },
+    {
+      "condition": "Years of past experience required: 3 Year (s)",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Needs same/similar supplies to government in each of 3 financial years; Nurture's similar government orders fall in FY2023-24, FY2025-26 (2 of 3). No MSE/startup relaxation in this bid. [P1, P9]"
+    },
+    {
+      "condition": "Past performance: 50 % of bid quantity",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Past Performance 50 %"
+        },
+        {
+          "page": 5,
+          "quote": "Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 50% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Needs 50% of 2 = 1 unit(s) of same/similar products supplied to government in one of the last 3 financial years; Nurture's best year is 4 drones. This criterion is not relaxed for MSEs/startups. [P9, P5]"
+    },
+    {
+      "condition": "Past project experience: 1 order(s) of at least 35% of estimated value; or 2 order(s) of at least 20% of estimated value; or 3 order(s) of at least 15% of estimated value",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "(i) Single order of at least 35% of estimated bid value; or"
+        },
+        {
+          "page": 11,
+          "quote": "(ii) Two orders of at least 20% each of estimated bid value; or"
+        },
+        {
+          "page": 11,
+          "quote": "(iii) Three orders of at least 15% each of estimated bid value."
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Thresholds are a % of the estimated bid value, which this document does not state. Nurture's similar orders: ₹92 lakh, ₹38 lakh. [P9, P8]"
+    },
+    {
+      "condition": "Earnest money deposit (EMD) of ₹6 lakh",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "EMD Amount 600000"
+        },
+        {
+          "page": 3,
+          "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "EMD is ₹6 lakh, but Nurture is exempt: an MSE manufacturer of the offered goods. [P11, P3, P2]"
+    },
+    {
+      "condition": "Performance security (ePBG) of 5% of contract value",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "ePBG Percentage(%) 5.00"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "No estimated value given; using the usual 2-5% EMD rule the 5% guarantee would be about ₹6 lakh-₹15 lakh, against Nurture's ₹10 lakh limit. Confirm the contract value. [P11]"
+    },
+    {
+      "condition": "Only Class-I / Class-II local suppliers (Make in India) may bid",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Allow participation only from Class 1/Class 2 local suppliers as per the Public procurement(Preference to Make-in-india) order 2017 date 16.09.2020(as amended and applicable time to time) Yes, in compliance with the MII ORDER : DPIIT Order(as amended and applicable time to time)"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "NA-S1 has 62% local content, so it is a Class-I local supplier. [P5, P6]"
+    },
+    {
+      "condition": "Technical specification and/or extra buyer terms are in attachments that are not part of this PDF",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Buyer uploaded ATC document Click here to view the file"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Specs, scope or qualifying criteria in those files could add conditions this analysis cannot see. Download them from GeM before bidding. [P5, P8]"
+    },
+    {
+      "condition": "OEM net worth must be positive",
+      "evidence": [
+        {
+          "page": 11,
+          "quote": "Net Worth of the OEM should be positive as per the last audited financial statement."
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "The profile gives turnover but not net worth. [P4]"
+    },
+    {
+      "condition": "Bidders from countries sharing a land border with India need registration with the Competent Authority",
+      "evidence": [
+        {
+          "page": 13,
+          "quote": "In terms of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is an Indian company (Gurugram) with no Chinese parts. [P1, P6]"
+    },
+    {
+      "condition": "Imported products need the OEM or its authorised seller to have an office in India",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "OEM IMPORTED PRODUCTS: In case of imported products, OEM or Authorized Seller of OEM should have a registered office in India to provide after sales service support in India."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is the Indian OEM; only motors are imported (from Taiwan), the drone is made by Nurture. [P1, P5, P6]"
+    },
+    {
+      "condition": "Functional service centre in the state of each consignee (or set one up within 30 days of award)",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "Bidder/OEM must have a Functional Service Centre in the State of each 9 / 13"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "The profile says Nurture can deliver and fly anywhere in India, not whether it has service centres. [P12]"
+    },
+    {
+      "condition": "All certificates and documents asked for in the bid, ATC and corrigenda must be uploaded, or the offer is rejected",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Certificates Bidder's offer is liable to be rejected if they don't upload any of the certificates / documents sought in the Bid document, ATC and Corrigendum if any."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "A paperwork step Nurture can meet if every document is uploaded. [P1]"
+    },
+    {
+      "condition": "Uploaded data sheet must match the offered specifications, or the bid is rejected",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "In case of any unexplained mismatch of technical parameters, the bid is liable for rejection."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture makes the product and can supply a matching data sheet. [P1]"
+    },
+    {
+      "condition": "Bidder must not be under liquidation, receivership or bankruptcy (undertaking needed)",
+      "evidence": [
+        {
+          "page": 8,
+          "quote": "Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nothing in the profile suggests this; Nurture is an operating company with growing turnover (assumption). [P1]"
+    }
+  ],
+  "is_nurture_business": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Surveillance Drone / Unmanned Aerial Vehicle (V2) (Q2)"
+      }
+    ],
+    "note": "Nurture makes a surveillance drone (NA-S1). [P5]"
+  },
+  "decision": "no_bid",
+  "decision_reasons": [
+    {
+      "reason": "Fails: OEM average turnover (last 3 years): 500 Lakh (s). Nurture is the OEM (it makes the drone), so its own turnover counts: average ₹120 lakh against ₹500 lakh required. No MSE/startup relaxation in this bid.",
+      "bid_evidence": [
+        {
+          "page": 1,
+          "quote": "OEM Average Turnover (Last 3 Years) 500 Lakh (s)"
+        }
+      ],
+      "profile_lines": [
+        "P4",
+        "P5"
+      ]
+    },
+    {
+      "reason": "Fails: Years of past experience required: 3 Year (s). Needs same/similar supplies to government in each of 3 financial years; Nurture's similar government orders fall in FY2023-24, FY2025-26 (2 of 3). No MSE/startup relaxation in this bid.",
+      "bid_evidence": [
+        {
+          "page": 1,
+          "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+        }
+      ],
+      "profile_lines": [
+        "P1",
+        "P9"
+      ]
+    }
+  ]
+}

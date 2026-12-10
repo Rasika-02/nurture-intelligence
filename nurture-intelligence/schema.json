@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GeM bid: bid or no-bid for Nurture",
+  "description": "1 file per bid PDF. Every 'evidence' needs the 1-based page number in the PDF and the exact words copied from that page. If a value is not in the document, set value to null and explain in 'note'.",
+  "type": "object",
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": ["page", "quote"],
+      "properties": {
+        "page": { "type": "integer", "minimum": 1 },
+        "quote": { "type": "string", "description": "Exact words from the PDF, copied, not paraphrased." }
+      }
+    },
+    "field": {
+      "type": "object",
+      "required": ["value", "evidence"],
+      "properties": {
+        "value": {},
+        "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } },
+        "note": { "type": "string", "description": "Assumptions, conflicts inside the document, or why the value may be out of date." }
+      }
+    }
+  },
+  "required": [
+    "bid_number", "what_is_being_bought", "buyer", "bid_end", "quantity_or_contract_period",
+    "estimated_bid_value_inr", "emd_amount_inr", "nurture_emd_exempt",
+    "bidder_min_avg_turnover_inr", "oem_min_avg_turnover_inr", "years_of_experience_required",
+    "past_performance_percent", "mse_exemption_experience_turnover", "startup_exemption_experience_turnover",
+    "local_content_rule", "knockout_conditions", "is_nurture_business", "decision", "decision_reasons"
+  ],
+  "properties": {
+    "bid_number": { "$ref": "#/$defs/field", "description": "For example GEM/2026/B/1234567." },
+    "what_is_being_bought": { "$ref": "#/$defs/field", "description": "1 plain-English line a non-expert understands." },
+    "buyer": { "$ref": "#/$defs/field", "description": "Ministry, department and organisation." },
+    "bid_end": { "$ref": "#/$defs/field", "description": "Bid end date and time in IST, format YYYY-MM-DD HH:MM. Say in 'note' if it may be out of date." },
+    "quantity_or_contract_period": { "$ref": "#/$defs/field", "description": "Total quantity for goods, contract period for services. Give the final value if the document changes it anywhere." },
+    "estimated_bid_value_inr": { "$ref": "#/$defs/field", "description": "Number in rupees, or null if not stated." },
+    "emd_amount_inr": { "$ref": "#/$defs/field", "description": "Number in rupees, 0 if no EMD." },
+    "nurture_emd_exempt": { "$ref": "#/$defs/field", "description": "yes, no or unclear, for Nurture as described in the test profile." },
+    "bidder_min_avg_turnover_inr": { "$ref": "#/$defs/field", "description": "Number in rupees, or null if not asked." },
+    "oem_min_avg_turnover_inr": { "$ref": "#/$defs/field", "description": "Number in rupees, or null if not asked." },
+    "years_of_experience_required": { "$ref": "#/$defs/field", "description": "Number of years, or null if not asked." },
+    "past_performance_percent": { "$ref": "#/$defs/field", "description": "Percent of the bid quantity or value that past orders must cover, or null." },
+    "mse_exemption_experience_turnover": { "$ref": "#/$defs/field", "description": "yes, no or not stated." },
+    "startup_exemption_experience_turnover": { "$ref": "#/$defs/field", "description": "yes, no or not stated." },
+    "local_content_rule": { "$ref": "#/$defs/field", "description": "What the bid says about Make in India, local content or Class-I suppliers, in 1 line." },
+    "knockout_conditions": {
+      "type": "array",
+      "description": "Every condition anywhere in the document that could disqualify Nurture.",
+      "items": {
+        "type": "object",
+        "required": ["condition", "evidence", "nurture_meets_it", "why"],
+        "properties": {
+          "condition": { "type": "string" },
+          "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } },
+          "nurture_meets_it": { "enum": ["yes", "no", "unclear"] },
+          "why": { "type": "string", "description": "Cite profile lines such as P4." }
+        }
+      }
+    },
+    "is_nurture_business": { "$ref": "#/$defs/field", "description": "yes or no: is this something Nurture makes or does, whatever the keyword tag says?" },
+    "decision": { "enum": ["bid", "no_bid", "bid_with_partner", "need_more_info"] },
+    "decision_reasons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["reason", "bid_evidence", "profile_lines"],
+        "properties": {
+          "reason": { "type": "string" },
+          "bid_evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" } },
+          "profile_lines": { "type": "array", "items": { "type": "string" }, "description": "For example [\"P2\", \"P4\"]." }
+        }
+      }
+    }
+  }
+}

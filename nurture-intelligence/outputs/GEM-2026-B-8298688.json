@@ -1,0 +1,240 @@
+{
+  "bid_number": {
+    "value": "GEM/2026/B/8298688",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid Number: GEM/2026/B/8298688"
+      }
+    ]
+  },
+  "what_is_being_bought": {
+    "value": "Drone-based patrolling of power transmission lines, as a service (1 Year(s)) for Power Grid Corporation Of India Limited.",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Custom Bid for Services - Drone based Transmission line patrolling"
+      }
+    ],
+    "note": "Summary written from the item category; the keyword tag 'drone' was not trusted on its own."
+  },
+  "buyer": {
+    "value": "Ministry Of Power / Power Grid Corporation Of India Limited",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Ministry/State Name Ministry Of Power"
+      },
+      {
+        "page": 1,
+        "quote": "Department Name Power Grid Corporation Of India Limited"
+      }
+    ]
+  },
+  "bid_end": {
+    "value": "2026-12-21 18:00",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid End Date/Time 21-12-2026 18:00:00"
+      }
+    ],
+    "note": "GeM can auto-extend by 7 days up to 1 time(s) if too few bids arrive, and a corrigendum can change the date; check the live bid."
+  },
+  "quantity_or_contract_period": {
+    "value": "1 Year(s)",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Contract Period 1 Year(s)"
+      },
+      {
+        "page": 11,
+        "quote": "Generic OPTION CLAUSE 25% :"
+      }
+    ],
+    "note": "Option clause: the buyer may change this by up to 25%."
+  },
+  "estimated_bid_value_inr": {
+    "value": 30847560,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Estimated Bid Value in INR (Inclusive of all taxes) 30847560"
+      }
+    ],
+    "note": "Declared by the buyer for guidance on EMD and eligibility only."
+  },
+  "emd_amount_inr": {
+    "value": 522840,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "EMD Amount 522840"
+      }
+    ]
+  },
+  "nurture_emd_exempt": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+      }
+    ],
+    "note": "Nurture is a Udyam-registered micro enterprise and would be the service provider. [P3, P8]"
+  },
+  "bidder_min_avg_turnover_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "No bidder turnover criterion in this document."
+  },
+  "oem_min_avg_turnover_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "No OEM turnover criterion in this document."
+  },
+  "years_of_experience_required": {
+    "value": null,
+    "evidence": [],
+    "note": "No years-of-experience filter in the bid details."
+  },
+  "past_performance_percent": {
+    "value": null,
+    "evidence": [],
+    "note": "No past performance % in the bid details. Any value-based project experience rule is listed under knockout_conditions."
+  },
+  "mse_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "MSE Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "startup_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Startup Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "local_content_rule": {
+    "value": "MII (Make in India) compliance required: yes.",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "MII Compliance Yes"
+      }
+    ]
+  },
+  "knockout_conditions": [
+    {
+      "condition": "Earnest money deposit (EMD) of ₹5.23 lakh",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "EMD Amount 522840"
+        },
+        {
+          "page": 3,
+          "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "EMD is ₹5.23 lakh, but Nurture is exempt: an MSE provider of the offered service. [P11, P3, P2]"
+    },
+    {
+      "condition": "Performance security (ePBG) of 5% of contract value",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "ePBG Percentage(%) 5.00"
+        },
+        {
+          "page": 2,
+          "quote": "Estimated Bid Value in INR (Inclusive of all taxes) 30847560"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Performance guarantee = 5% of the ₹308.48 lakh estimated value = ₹15.42 lakh; Nurture can put up at most ₹10 lakh in guarantees at a time. MSE status does not waive the performance guarantee. [P11]"
+    },
+    {
+      "condition": "Technical specification and/or extra buyer terms are in attachments that are not part of this PDF",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Project Experience and Qualifying Criteria Requirement:1795177445.pdf"
+        },
+        {
+          "page": 4,
+          "quote": "Scope of Work:1795161418.pdf"
+        },
+        {
+          "page": 12,
+          "quote": "Buyer uploaded ATC document Click here to view the file"
+        },
+        {
+          "page": 12,
+          "quote": "File Attachment Click here to view the file"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Specs, scope or qualifying criteria in those files could add conditions this analysis cannot see. Download them from GeM before bidding. [P5, P8]"
+    },
+    {
+      "condition": "Bidders from countries sharing a land border with India need registration with the Competent Authority",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "In terms of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is an Indian company (Gurugram) with no Chinese parts. [P1, P6]"
+    },
+    {
+      "condition": "Bidder must not be under liquidation, receivership or bankruptcy (undertaking needed)",
+      "evidence": [
+        {
+          "page": 12,
+          "quote": "Generic Bidder financial standing: The bidder should not be under liquidation, court receivership or similar proceedings, should not be bankrupt."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nothing in the profile suggests this; Nurture is an operating company with growing turnover (assumption). [P1]"
+    }
+  ],
+  "is_nurture_business": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Custom Bid for Services - Drone based Transmission line patrolling"
+      }
+    ],
+    "note": "Power-line patrol is drone inspection, a Nurture service; it has 4 certified pilots and has done a power-line patrol pilot. [P8]"
+  },
+  "decision": "no_bid",
+  "decision_reasons": [
+    {
+      "reason": "Fails: Performance security (ePBG) of 5% of contract value. Performance guarantee = 5% of the ₹308.48 lakh estimated value = ₹15.42 lakh; Nurture can put up at most ₹10 lakh in guarantees at a time. MSE status does not waive the performance guarantee.",
+      "bid_evidence": [
+        {
+          "page": 3,
+          "quote": "ePBG Percentage(%) 5.00"
+        },
+        {
+          "page": 2,
+          "quote": "Estimated Bid Value in INR (Inclusive of all taxes) 30847560"
+        }
+      ],
+      "profile_lines": [
+        "P11"
+      ]
+    }
+  ]
+}

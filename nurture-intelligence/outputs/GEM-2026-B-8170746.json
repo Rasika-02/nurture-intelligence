@@ -1,0 +1,399 @@
+{
+  "bid_number": {
+    "value": "GEM/2026/B/8170746",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid Number: GEM/2026/B/8170746"
+      }
+    ]
+  },
+  "what_is_being_bought": {
+    "value": "Upgrade or supply of a missile system used against drones (Upgradation of Igla1M msl system against Counter UAS Threat in 14 Corps Z) for Indian Army. Not a drone. Quantity 16.",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Upgradation of Igla1M msl system against Counter UAS Threat in 14 Corps Z"
+      }
+    ],
+    "note": "Summary written from the item category; the keyword tag 'drone' was not trusted on its own."
+  },
+  "buyer": {
+    "value": "Ministry Of Defence / Department Of Military Affairs / Indian Army",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Ministry/State Name Ministry Of Defence"
+      },
+      {
+        "page": 1,
+        "quote": "Department Name Department Of Military Affairs"
+      },
+      {
+        "page": 1,
+        "quote": "Organisation Name Indian Army"
+      }
+    ]
+  },
+  "bid_end": {
+    "value": "2026-12-30 21:00",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid End Date/Time 30-12-2026 21:00:00"
+      }
+    ],
+    "note": "GeM can auto-extend by 3 days up to 3 time(s) if too few bids arrive, and a corrigendum can change the date; check the live bid."
+  },
+  "quantity_or_contract_period": {
+    "value": 16,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Total Quantity 16"
+      },
+      {
+        "page": 11,
+        "quote": "Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 50 percent of bid quantity at the time of placement of contract."
+      }
+    ],
+    "note": "Option clause: the buyer may change this by up to 50%."
+  },
+  "estimated_bid_value_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "The document does not state an estimated bid value."
+  },
+  "emd_amount_inr": {
+    "value": 37871392,
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "EMD Amount 37871392"
+      }
+    ]
+  },
+  "nurture_emd_exempt": {
+    "value": "unclear",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+      }
+    ],
+    "note": "Nurture would not make this item, so the MSE manufacturer exemption would not apply; and the item is outside its business anyway. [P3, P10]"
+  },
+  "bidder_min_avg_turnover_inr": {
+    "value": 5000000,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 50 Lakh (s)"
+      }
+    ],
+    "note": "Stated as '50 Lakh (s)'."
+  },
+  "oem_min_avg_turnover_inr": {
+    "value": 5000000,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "OEM Average Turnover (Last 3 Years) 50 Lakh (s)"
+      }
+    ],
+    "note": "Stated as '50 Lakh (s)'."
+  },
+  "years_of_experience_required": {
+    "value": 3,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+      }
+    ]
+  },
+  "past_performance_percent": {
+    "value": 50,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Past Performance 50 %"
+      }
+    ]
+  },
+  "mse_exemption_experience_turnover": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "MSE Relaxation for Years Of Experience and Turnover Yes | Complete"
+      }
+    ],
+    "note": "Stated as 'Yes | Complete' (full relaxation)."
+  },
+  "startup_exemption_experience_turnover": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Startup Relaxation for Years Of Experience and Turnover Yes | Complete"
+      }
+    ],
+    "note": "Stated as 'Yes | Complete' (full relaxation)."
+  },
+  "local_content_rule": {
+    "value": "Only Class-I and Class-II local suppliers (Make in India order) may bid; Make in India purchase preference: yes; local content of 20% or less is treated as non-local (PPLC policy).",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "Allow participation only from Class 1/Class 2 local suppliers as per the Public procurement(Preference to Make-in-india) order 2017 date 16.09.2020(as amended and applicable time to time) Yes"
+      },
+      {
+        "page": 4,
+        "quote": "MII Purchase Preference Yes"
+      },
+      {
+        "page": 10,
+        "quote": "Accordingly, bidders with Local Content less than or equal to 20% will be treated as \"Non Local Supplier\"."
+      }
+    ]
+  },
+  "knockout_conditions": [
+    {
+      "condition": "What is being bought is a weapon / counter-drone system",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Item Category Upgradation of Igla1M msl system against Counter UAS Threat in 14 Corps Z"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "The item is a missile system used against drones ('igla' in the item name). Nurture will not work on weapons, missile or gun systems, or counter-drone jamming. [P10]"
+    },
+    {
+      "condition": "Minimum average annual turnover of the bidder: 50 Lakh (s)",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 50 Lakh (s)"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "MSE relaxation applies (Nurture is a Udyam-registered MSE); startup relaxation applies (DPIIT startup, certificate valid on the opening date), so the turnover criterion is relaxed. (Average turnover ₹120 lakh over FY2023-24, FY2024-25, FY2025-26 anyway.) [P4, P1, P3, P2]"
+    },
+    {
+      "condition": "OEM average turnover (last 3 years): 50 Lakh (s)",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "OEM Average Turnover (Last 3 Years) 50 Lakh (s)"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Nurture would not be the OEM of these products, so this depends on other makers. [P5, P10]"
+    },
+    {
+      "condition": "Years of past experience required: 3 Year (s)",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "MSE relaxation applies (Nurture is a Udyam-registered MSE); startup relaxation applies (DPIIT startup, certificate valid on the opening date), so the experience criterion is relaxed. [P1, P9, P3, P2]"
+    },
+    {
+      "condition": "Past performance: 50 % of bid quantity",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Past Performance 50 %"
+        },
+        {
+          "page": 5,
+          "quote": "Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 50% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU."
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Needs past supply of 50% of these same/similar products (8 units); Nurture has supplied only its own drones. [P9, P5]"
+    },
+    {
+      "condition": "Earnest money deposit (EMD) of ₹378.71 lakh",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "EMD Amount 37871392"
+        },
+        {
+          "page": 3,
+          "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "EMD ₹378.71 lakh is more than Nurture's guarantee limit of ₹10 lakh, and the MSE exemption does not clearly apply. [P11, P3, P2]"
+    },
+    {
+      "condition": "Performance security (ePBG) of 5% of contract value",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "ePBG Percentage(%) 5.00"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "The bid gives no estimated value. Government EMD is normally 2-5% of the estimated value (GFR rule 170), so an EMD of ₹378.71 lakh implies a value of at least ₹7,574.28 lakh and a 5% performance guarantee of at least ₹378.71 lakh: above Nurture's ₹10 lakh limit. This is an estimate; confirm the value. [P11]"
+    },
+    {
+      "condition": "Only Class-I / Class-II local suppliers (Make in India) may bid",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Allow participation only from Class 1/Class 2 local suppliers as per the Public procurement(Preference to Make-in-india) order 2017 date 16.09.2020(as amended and applicable time to time) Yes, in compliance with the MII ORDER : DPIIT Order(as amended and applicable time to time)"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Local content of the products Nurture would offer is not in the profile (they are not Nurture products). [P5, P10]"
+    },
+    {
+      "condition": "Local content of 20% or less counts as a non-local supplier (PPLC policy)",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Accordingly, bidders with Local Content less than or equal to 20% will be treated as \"Non Local Supplier\"."
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "No Nurture product fits this bid. [P5]"
+    },
+    {
+      "condition": "Bidder or OEM must hold ISO 9001 certification",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Certificates ISO 9001: The bidder or the OEM of the offered products must have ISO 9001 certification."
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "The profile does not say whether Nurture holds ISO 9001. [P1, P5]"
+    },
+    {
+      "condition": "OEM net worth must be positive",
+      "evidence": [
+        {
+          "page": 9,
+          "quote": "Net Worth of the OEM should be positive as per the last audited financial statement."
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "The profile gives turnover but not net worth. [P4]"
+    },
+    {
+      "condition": "BIS licence / type test / approval certificates as per product specification",
+      "evidence": [
+        {
+          "page": 10,
+          "quote": "Certificates The bidder is required to upload, along with the bid, all relevant certificates such as BIS licence, type test certificate, approval certificates and other certificates as prescribed in the Product Specification given in the bid document. 10 / 14"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "These would have to come from the other makers' products; Nurture does not resell (P10). [P5, P10]"
+    },
+    {
+      "condition": "Bidders from countries sharing a land border with India need registration with the Competent Authority",
+      "evidence": [
+        {
+          "page": 14,
+          "quote": "In terms of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is an Indian company (Gurugram) with no Chinese parts. [P1, P6]"
+    }
+  ],
+  "is_nurture_business": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Upgradation of Igla1M msl system against Counter UAS Threat in 14 Corps Z"
+      }
+    ],
+    "note": "The item is a missile system used against drones ('igla' in the item name). Nurture will not work on weapons, missile or gun systems, or counter-drone jamming. [P10]"
+  },
+  "decision": "no_bid",
+  "decision_reasons": [
+    {
+      "reason": "The item is a missile system used against drones ('igla' in the item name). Nurture will not work on weapons, missile or gun systems, or counter-drone jamming.",
+      "bid_evidence": [
+        {
+          "page": 1,
+          "quote": "Item Category Upgradation of Igla1M msl system against Counter UAS Threat in 14 Corps Z"
+        }
+      ],
+      "profile_lines": [
+        "P10"
+      ]
+    },
+    {
+      "reason": "Past performance: 50 % of bid quantity: Needs past supply of 50% of these same/similar products (8 units); Nurture has supplied only its own drones.",
+      "bid_evidence": [
+        {
+          "page": 2,
+          "quote": "Past Performance 50 %"
+        },
+        {
+          "page": 5,
+          "quote": "Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 50% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU."
+        }
+      ],
+      "profile_lines": [
+        "P5",
+        "P9"
+      ]
+    },
+    {
+      "reason": "Earnest money deposit (EMD) of ₹378.71 lakh: EMD ₹378.71 lakh is more than Nurture's guarantee limit of ₹10 lakh, and the MSE exemption does not clearly apply.",
+      "bid_evidence": [
+        {
+          "page": 3,
+          "quote": "EMD Amount 37871392"
+        },
+        {
+          "page": 3,
+          "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+        }
+      ],
+      "profile_lines": [
+        "P2",
+        "P3",
+        "P11"
+      ]
+    },
+    {
+      "reason": "Performance security (ePBG) of 5% of contract value: The bid gives no estimated value. Government EMD is normally 2-5% of the estimated value (GFR rule 170), so an EMD of ₹378.71 lakh implies a value of at least ₹7,574.28 lakh and a 5% performance guarantee of at least ₹378.71 lakh: above Nurture's ₹10 lakh limit. This is an estimate; confirm the value.",
+      "bid_evidence": [
+        {
+          "page": 3,
+          "quote": "ePBG Percentage(%) 5.00"
+        }
+      ],
+      "profile_lines": [
+        "P11"
+      ]
+    },
+    {
+      "reason": "BIS licence / type test / approval certificates as per product specification: These would have to come from the other makers' products; Nurture does not resell (P10).",
+      "bid_evidence": [
+        {
+          "page": 10,
+          "quote": "Certificates The bidder is required to upload, along with the bid, all relevant certificates such as BIS licence, type test certificate, approval certificates and other certificates as prescribed in the Product Specification given in the bid document. 10 / 14"
+        }
+      ],
+      "profile_lines": [
+        "P5",
+        "P10"
+      ]
+    }
+  ]
+}

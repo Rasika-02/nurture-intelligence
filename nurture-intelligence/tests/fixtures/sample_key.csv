@@ -1,0 +1,10 @@
+bid,field,value,page,quote,note
+GEM-2026-B-8300930,bid_number,GEM/2026/B/8300930,1,Bid Number: GEM/2026/B/8300930,test row
+GEM-2026-B-8300930,emd_amount_inr,600000,3,EMD Amount 600000,test row
+GEM-2026-B-8300930,oem_min_avg_turnover_inr,500 lakh,1,OEM Average Turnover (Last 3 Years),test row
+GEM-2026-B-8300930,estimated_bid_value_inr,null,,,test row
+GEM-2026-B-8300930,past_performance_percent,40,2,Past Performance 50 %,deliberately wrong value
+GEM-2026-B-8300930,buyer,Home Department Gujarat Anti Terrorism Squad,1,Office Name Anti Terrorism Squad,test row
+GEM-2026-B-8300930,bid_end,2026-12-12 15:00,1,Bid End Date/Time 12-12-2026 15:00,test row
+GEM-2026-B-8300930,decision,no_bid,,,test row
+GEM-2026-B-8300930,years_of_experience_required,3,1,Years of Past Experiance Required,deliberate typo in quote

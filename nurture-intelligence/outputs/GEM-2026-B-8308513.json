@@ -1,0 +1,252 @@
+{
+  "bid_number": {
+    "value": "GEM/2026/B/8308513",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid Number: GEM/2026/B/8308513"
+      }
+    ]
+  },
+  "what_is_being_bought": {
+    "value": "Hiring an agency for drone photography, videography and video editing (4 Year(s) 6 Month(s)) for Nlc India Limited.",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Custom Bid for Services - Hiring Agency for Drone Photography & Drone Videography and Post-Production Service for NTTPP Project"
+      }
+    ],
+    "note": "Summary written from the item category; the keyword tag 'drone' was not trusted on its own."
+  },
+  "buyer": {
+    "value": "Ministry Of Coal / Materials Management / Nlc India Limited",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Ministry/State Name Ministry Of Coal"
+      },
+      {
+        "page": 1,
+        "quote": "Department Name Materials Management"
+      },
+      {
+        "page": 1,
+        "quote": "Organisation Name Nlc India Limited"
+      }
+    ]
+  },
+  "bid_end": {
+    "value": "2026-12-15 16:00",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid End Date/Time 15-12-2026 16:00:00"
+      }
+    ],
+    "note": "GeM can auto-extend by 3 days up to 2 time(s) if too few bids arrive, and a corrigendum can change the date; check the live bid."
+  },
+  "quantity_or_contract_period": {
+    "value": "4 Year(s) 6 Month(s)",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Contract Period 4 Year(s) 6 Month(s)"
+      },
+      {
+        "page": 5,
+        "quote": "Generic OPTION CLAUSE 50% :"
+      }
+    ],
+    "note": "Option clause: the buyer may change this by up to 50%."
+  },
+  "estimated_bid_value_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "The document does not state an estimated bid value."
+  },
+  "emd_amount_inr": {
+    "value": 85000,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "EMD Amount 85000"
+      }
+    ]
+  },
+  "nurture_emd_exempt": {
+    "value": "unclear",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+      }
+    ],
+    "note": "Nurture is an MSE service provider in general, but not of this kind of service. [P3, P8]"
+  },
+  "bidder_min_avg_turnover_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "No bidder turnover criterion in this document."
+  },
+  "oem_min_avg_turnover_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "No OEM turnover criterion in this document."
+  },
+  "years_of_experience_required": {
+    "value": null,
+    "evidence": [],
+    "note": "No years-of-experience filter in the bid details."
+  },
+  "past_performance_percent": {
+    "value": null,
+    "evidence": [],
+    "note": "No past performance % in the bid details. Any value-based project experience rule is listed under knockout_conditions."
+  },
+  "mse_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "MSE Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "startup_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Startup Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "local_content_rule": {
+    "value": "MII (Make in India) compliance required: yes.",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "MII Compliance Yes"
+      }
+    ]
+  },
+  "knockout_conditions": [
+    {
+      "condition": "The bid buys items Nurture does not make or services it does not do",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Item Category Custom Bid for Services - Hiring Agency for Drone Photography & Drone Videography and Post-Production Service for NTTPP Project"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "This is photo/video production, which Nurture has never done; its drone services are survey and inspection. [P8]"
+    },
+    {
+      "condition": "Executed similar work of a minimum value: 1 work(s) of at least ₹26.93 lakh; or 2 work(s) of at least ₹16.83 lakh; or 3 work(s) of at least ₹13.47 lakh",
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "The bidder should have successfully executed Drone Based Photography/ Drone Based Videography work within the last seven (7) years prior to the orig inal scheduled date of tender opening in any Government / Quasi Government /PSU / PSE / Public Limited Company, in their own name / in the name of any o ne of the"
+        },
+        {
+          "page": 5,
+          "quote": "A) One work of Executed value not less than Rs.26,93,232/-(Rupees Twenty-Six Lakh Ninety-Three Thousand Two Hundred and Thirty Two only) Under a single contract agreement/work."
+        },
+        {
+          "page": 5,
+          "quote": "(Or) B) Two works of executed value each not less than Rs.16,83,270/-( Rupees Sixteen Lak Eighty-Three Thousand Two Hundred and Se venty only) under two contract agreements/work orders."
+        },
+        {
+          "page": 5,
+          "quote": "(Or) C) Three works of executed value each not less than Rs. 13,46,616/ -(Rupees Thirteen Lakh Forty-Six Thousand Six Hundred Sixteen only) under three contract agreements/work orders."
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Options: 1 work(s) of ₹26.93 lakh+; 2 work(s) of ₹16.83 lakh+; 3 work(s) of ₹13.47 lakh+. Nurture's same/similar executed work: none (its only survey order is not photography/videography). [P8, P9]"
+    },
+    {
+      "condition": "Earnest money deposit (EMD) of ₹0.85 lakh",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "EMD Amount 85000"
+        },
+        {
+          "page": 3,
+          "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "EMD ₹0.85 lakh is within Nurture's guarantee limit of ₹10 lakh. [P11, P3, P2]"
+    },
+    {
+      "condition": "Performance security (ePBG) of 5% of contract value",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "ePBG Percentage(%) 5.00"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "No estimated value given; using the usual 2-5% EMD rule the 5% guarantee would be about ₹0.85 lakh-₹2.12 lakh, within Nurture's ₹10 lakh limit. Estimate only. [P11]"
+    },
+    {
+      "condition": "Bidders from countries sharing a land border with India need registration with the Competent Authority",
+      "evidence": [
+        {
+          "page": 7,
+          "quote": "In terms of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is an Indian company (Gurugram) with no Chinese parts. [P1, P6]"
+    }
+  ],
+  "is_nurture_business": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Custom Bid for Services - Hiring Agency for Drone Photography & Drone Videography and Post-Production Service for NTTPP Project"
+      }
+    ],
+    "note": "This is photo/video production, which Nurture has never done; its drone services are survey and inspection. [P8]"
+  },
+  "decision": "no_bid",
+  "decision_reasons": [
+    {
+      "reason": "This is photo/video production, which Nurture has never done; its drone services are survey and inspection.",
+      "bid_evidence": [
+        {
+          "page": 1,
+          "quote": "Item Category Custom Bid for Services - Hiring Agency for Drone Photography & Drone Videography and Post-Production Service for NTTPP Project"
+        }
+      ],
+      "profile_lines": [
+        "P8"
+      ]
+    },
+    {
+      "reason": "Executed similar work of a minimum value: 1 work(s) of at least ₹26.93 lakh; or 2 work(s) of at least ₹16.83 lakh; or 3 work(s) of at least ₹13.47 lakh: Options: 1 work(s) of ₹26.93 lakh+; 2 work(s) of ₹16.83 lakh+; 3 work(s) of ₹13.47 lakh+. Nurture's same/similar executed work: none (its only survey order is not photography/videography).",
+      "bid_evidence": [
+        {
+          "page": 5,
+          "quote": "The bidder should have successfully executed Drone Based Photography/ Drone Based Videography work within the last seven (7) years prior to the orig inal scheduled date of tender opening in any Government / Quasi Government /PSU / PSE / Public Limited Company, in their own name / in the name of any o ne of the"
+        },
+        {
+          "page": 5,
+          "quote": "A) One work of Executed value not less than Rs.26,93,232/-(Rupees Twenty-Six Lakh Ninety-Three Thousand Two Hundred and Thirty Two only) Under a single contract agreement/work."
+        },
+        {
+          "page": 5,
+          "quote": "(Or) B) Two works of executed value each not less than Rs.16,83,270/-( Rupees Sixteen Lak Eighty-Three Thousand Two Hundred and Se venty only) under two contract agreements/work orders."
+        }
+      ],
+      "profile_lines": [
+        "P8",
+        "P9"
+      ]
+    }
+  ]
+}

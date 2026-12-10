@@ -1,0 +1,395 @@
+{
+  "bid_number": {
+    "value": "GEM/2026/B/8272146",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid Number: GEM/2026/B/8272146"
+      }
+    ]
+  },
+  "what_is_being_bought": {
+    "value": "A bundle of about 24 different items (Fixed Computer Workstation, Computer Monitor, High End Laptop - Notebook, Electronic Lectern System, ...), 56 pieces in total for Indian Army. Not a drone Nurture makes.",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Fixed Computer Workstation (V2) (Q2) , Computer Monitor (V2) (Q2) , High End Laptop - Notebook (Q2) , Electronic Lectern System (Q2) , Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) (Q2) , 3 DOF Gimbal Test Jig for Drone testing , Work Station of hot tweezers with Soldering Iron , Tool boxes anti static mats and Spares , spare parts and consumables , CNC Carbon Fiber cutting Machine , Bamboo Lab 3D Printer with Scanner , Drone Inventory Shelf , Workstation Bench , Li ion Battery Spot Welding Machine , BLDC MOTOR thrust bench including software , QC QA Station , Drone Circuit Testing Jig and Power Mgt Module , Multimeter set , Battery Charging Setup , Design Manuals and books , 2 Ton AC Hot and Cold , Drone Thrust machine , Chair , Installation and Commissioning"
+      }
+    ],
+    "note": "Summary written from the item category; the keyword tag 'drone' was not trusted on its own."
+  },
+  "buyer": {
+    "value": "Ministry Of Defence / Department Of Military Affairs / Indian Army",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Ministry/State Name Ministry Of Defence"
+      },
+      {
+        "page": 1,
+        "quote": "Department Name Department Of Military Affairs"
+      },
+      {
+        "page": 1,
+        "quote": "Organisation Name Indian Army"
+      }
+    ]
+  },
+  "bid_end": {
+    "value": "2026-12-19 21:00",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid End Date/Time 19-12-2026 21:00:00"
+      }
+    ],
+    "note": "GeM can auto-extend by 3 days up to 2 time(s) if too few bids arrive, and a corrigendum can change the date; check the live bid."
+  },
+  "quantity_or_contract_period": {
+    "value": 56,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Total Quantity 56"
+      },
+      {
+        "page": 23,
+        "quote": "Generic OPTION CLAUSE: The Purchaser reserves the right to increase or decrease the quantity to be ordered up to 25 percent of bid quantity at the time of placement of contract."
+      }
+    ],
+    "note": "Total across all items in the bundle. Option clause: the buyer may change this by up to 25%."
+  },
+  "estimated_bid_value_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "The document does not state an estimated bid value."
+  },
+  "emd_amount_inr": {
+    "value": 150000,
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "EMD Amount 150000"
+      }
+    ]
+  },
+  "nurture_emd_exempt": {
+    "value": "unclear",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+      }
+    ],
+    "note": "Nurture would not be the manufacturer here, so the MSE route (manufacturers only, traders excluded) does not apply. DPIIT startups are exempt under GeM GTC, but this document does not say so. [P2, P3, P10]"
+  },
+  "bidder_min_avg_turnover_inr": {
+    "value": 2000000,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 20 Lakh (s)"
+      }
+    ],
+    "note": "Stated as '20 Lakh (s)'."
+  },
+  "oem_min_avg_turnover_inr": {
+    "value": 2500000,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "OEM Average Turnover (Last 3 Years) 25 Lakh (s)"
+      }
+    ],
+    "note": "Stated as '25 Lakh (s)'."
+  },
+  "years_of_experience_required": {
+    "value": 3,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+      }
+    ]
+  },
+  "past_performance_percent": {
+    "value": 70,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Past Performance 70 %"
+      }
+    ]
+  },
+  "mse_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "MSE Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "startup_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "Startup Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "local_content_rule": {
+    "value": "Only Class-I and Class-II local suppliers (Make in India order) may bid; Make in India purchase preference: yes.",
+    "evidence": [
+      {
+        "page": 4,
+        "quote": "Allow participation only from Class 1/Class 2 local suppliers as per the Public procurement(Preference to Make-in-india) order 2017 date 16.09.2020(as amended and applicable time to time) Yes"
+      },
+      {
+        "page": 4,
+        "quote": "MII Purchase Preference Yes"
+      }
+    ]
+  },
+  "knockout_conditions": [
+    {
+      "condition": "The bid buys items Nurture does not make or services it does not do",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Item Category Fixed Computer Workstation (V2) (Q2) , Computer Monitor (V2) (Q2) , High End Laptop - Notebook (Q2) , Electronic Lectern System (Q2) , Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) (Q2) , 3 DOF Gimbal Test Jig for Drone testing , Work Station of hot tweezers with Soldering Iron , Tool boxes anti static mats and Spares , spare parts and consumables , CNC Carbon Fiber cutting Machine , Bamboo Lab 3D Printer with Scanner , Drone Inventory Shelf , Workstation Bench , Li ion Battery Spot Welding Machine , BLDC MOTOR thrust bench including software , QC QA Station , Drone Circuit Testing Jig and Power Mgt Module , Multimeter set , Battery Charging Setup , Design Manuals and books , 2 Ton AC Hot and Cold , Drone Thrust machine , Chair , Installation and Commissioning"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Most items are other brands' equipment that Nurture would have to resell as a trader; only 4 item names mention drones and none is a Nurture drone. [P10, P5]"
+    },
+    {
+      "condition": "Minimum average annual turnover of the bidder: 20 Lakh (s)",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Minimum Average Annual Turnover of the bidder (For the last 3 Financial Years) 20 Lakh (s)"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Needs an average of ₹20 lakh; Nurture's average over FY2023-24, FY2024-25, FY2025-26 (the completed years since incorporation, as the bid allows) is ₹120 lakh. No MSE/startup relaxation in this bid. [P4, P1]"
+    },
+    {
+      "condition": "OEM average turnover (last 3 years): 25 Lakh (s)",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "OEM Average Turnover (Last 3 Years) 25 Lakh (s)"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Nurture would not be the OEM of these products, so this depends on other makers. [P5, P10]"
+    },
+    {
+      "condition": "Years of past experience required: 3 Year (s)",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Needs same/similar supplies to government in each of 3 financial years; Nurture's similar government orders fall in none (0 of 3). No MSE/startup relaxation in this bid. [P1, P9]"
+    },
+    {
+      "condition": "Past performance: 70 % of bid quantity",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Past Performance 70 %"
+        },
+        {
+          "page": 5,
+          "quote": "Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 70% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU."
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Needs past supply of 70% of these same/similar products (40 units); Nurture has supplied only its own drones. [P9, P5]"
+    },
+    {
+      "condition": "Past project experience: 1 order(s) of at least 35% of estimated value; or 2 order(s) of at least 20% of estimated value; or 3 order(s) of at least 15% of estimated value",
+      "evidence": [
+        {
+          "page": 26,
+          "quote": "(i) Single order of at least 35% of estimated bid value; or"
+        },
+        {
+          "page": 26,
+          "quote": "(ii) Two orders of at least 20% each of estimated bid value; or"
+        },
+        {
+          "page": 26,
+          "quote": "(iii) Three orders of at least 15% each of estimated bid value."
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "Thresholds are a % of the estimated bid value, which this document does not state. Nurture has no same/similar orders to offer. [P9, P8]"
+    },
+    {
+      "condition": "Earnest money deposit (EMD) of ₹1.50 lakh",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "EMD Amount 150000"
+        },
+        {
+          "page": 3,
+          "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "EMD ₹1.50 lakh is within Nurture's guarantee limit of ₹10 lakh. [P11, P3, P2]"
+    },
+    {
+      "condition": "Performance security (ePBG) of 3% of contract value",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "ePBG Percentage(%) 3.00"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "No estimated value given; using the usual 2-5% EMD rule the 3% guarantee would be about ₹0.90 lakh-₹2.25 lakh, within Nurture's ₹10 lakh limit. Estimate only. [P11]"
+    },
+    {
+      "condition": "Only Class-I / Class-II local suppliers (Make in India) may bid",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Allow participation only from Class 1/Class 2 local suppliers as per the Public procurement(Preference to Make-in-india) order 2017 date 16.09.2020(as amended and applicable time to time) Yes, in compliance with the MII ORDER : DPIIT Order(as amended and applicable time to time)"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Local content of the products Nurture would offer is not in the profile (they are not Nurture products). [P5, P10]"
+    },
+    {
+      "condition": "Bidder or OEM must hold ISO 9001 certification",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "Certificates ISO 9001: The bidder or the OEM of the offered products must have ISO 9001 certification."
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "The profile does not say whether Nurture holds ISO 9001. [P1, P5]"
+    },
+    {
+      "condition": "BIS licence / type test / approval certificates as per product specification",
+      "evidence": [
+        {
+          "page": 25,
+          "quote": "Certificates The bidder is required to upload, along with the bid, all relevant certificates such as BIS licence, type test certificate, approval certificates and other certificates as prescribed in the Product Specification given in the bid document."
+        }
+      ],
+      "nurture_meets_it": "no",
+      "why": "These would have to come from the other makers' products; Nurture does not resell (P10). [P5, P10]"
+    },
+    {
+      "condition": "Bidders from countries sharing a land border with India need registration with the Competent Authority",
+      "evidence": [
+        {
+          "page": 27,
+          "quote": "In terms of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is an Indian company (Gurugram) with no Chinese parts. [P1, P6]"
+    }
+  ],
+  "is_nurture_business": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Fixed Computer Workstation (V2) (Q2) , Computer Monitor (V2) (Q2) , High End Laptop - Notebook (Q2) , Electronic Lectern System (Q2) , Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) (Q2) , 3 DOF Gimbal Test Jig for Drone testing , Work Station of hot tweezers with Soldering Iron , Tool boxes anti static mats and Spares , spare parts and consumables , CNC Carbon Fiber cutting Machine , Bamboo Lab 3D Printer with Scanner , Drone Inventory Shelf , Workstation Bench , Li ion Battery Spot Welding Machine , BLDC MOTOR thrust bench including software , QC QA Station , Drone Circuit Testing Jig and Power Mgt Module , Multimeter set , Battery Charging Setup , Design Manuals and books , 2 Ton AC Hot and Cold , Drone Thrust machine , Chair , Installation and Commissioning"
+      }
+    ],
+    "note": "Most items are other brands' equipment that Nurture would have to resell as a trader; only 4 item names mention drones and none is a Nurture drone. [P5, P10]"
+  },
+  "decision": "no_bid",
+  "decision_reasons": [
+    {
+      "reason": "Most items are other brands' equipment that Nurture would have to resell as a trader; only 4 item names mention drones and none is a Nurture drone.",
+      "bid_evidence": [
+        {
+          "page": 1,
+          "quote": "Item Category Fixed Computer Workstation (V2) (Q2) , Computer Monitor (V2) (Q2) , High End Laptop - Notebook (Q2) , Electronic Lectern System (Q2) , Online UPS (?10 KVA) With Battery Conforming To IS 16242 (Part 1) (Q2) , 3 DOF Gimbal Test Jig for Drone testing , Work Station of hot tweezers with Soldering Iron , Tool boxes anti static mats and Spares , spare parts and consumables , CNC Carbon Fiber cutting Machine , Bamboo Lab 3D Printer with Scanner , Drone Inventory Shelf , Workstation Bench , Li ion Battery Spot Welding Machine , BLDC MOTOR thrust bench including software , QC QA Station , Drone Circuit Testing Jig and Power Mgt Module , Multimeter set , Battery Charging Setup , Design Manuals and books , 2 Ton AC Hot and Cold , Drone Thrust machine , Chair , Installation and Commissioning"
+        }
+      ],
+      "profile_lines": [
+        "P5",
+        "P10"
+      ]
+    },
+    {
+      "reason": "Years of past experience required: 3 Year (s): Needs same/similar supplies to government in each of 3 financial years; Nurture's similar government orders fall in none (0 of 3). No MSE/startup relaxation in this bid.",
+      "bid_evidence": [
+        {
+          "page": 2,
+          "quote": "Years of Past Experience Required for same/similar service 3 Year (s)"
+        }
+      ],
+      "profile_lines": [
+        "P1",
+        "P9"
+      ]
+    },
+    {
+      "reason": "Past performance: 70 % of bid quantity: Needs past supply of 70% of these same/similar products (40 units); Nurture has supplied only its own drones.",
+      "bid_evidence": [
+        {
+          "page": 2,
+          "quote": "Past Performance 70 %"
+        },
+        {
+          "page": 5,
+          "quote": "Past Performance: The Bidder or its OEM {themselves or through re-seller(s)} should have supplied same or similar Category Products for 70% of bid quantity, in at least one of the last three Financial years before the bid opening date to any Central / State Govt Organization / PSU."
+        }
+      ],
+      "profile_lines": [
+        "P5",
+        "P9"
+      ]
+    },
+    {
+      "reason": "Past project experience: 1 order(s) of at least 35% of estimated value; or 2 order(s) of at least 20% of estimated value; or 3 order(s) of at least 15% of estimated value: Thresholds are a % of the estimated bid value, which this document does not state. Nurture has no same/similar orders to offer.",
+      "bid_evidence": [
+        {
+          "page": 26,
+          "quote": "(i) Single order of at least 35% of estimated bid value; or"
+        },
+        {
+          "page": 26,
+          "quote": "(ii) Two orders of at least 20% each of estimated bid value; or"
+        },
+        {
+          "page": 26,
+          "quote": "(iii) Three orders of at least 15% each of estimated bid value."
+        }
+      ],
+      "profile_lines": [
+        "P8",
+        "P9"
+      ]
+    },
+    {
+      "reason": "BIS licence / type test / approval certificates as per product specification: These would have to come from the other makers' products; Nurture does not resell (P10).",
+      "bid_evidence": [
+        {
+          "page": 25,
+          "quote": "Certificates The bidder is required to upload, along with the bid, all relevant certificates such as BIS licence, type test certificate, approval certificates and other certificates as prescribed in the Product Specification given in the bid document."
+        }
+      ],
+      "profile_lines": [
+        "P5",
+        "P10"
+      ]
+    }
+  ]
+}

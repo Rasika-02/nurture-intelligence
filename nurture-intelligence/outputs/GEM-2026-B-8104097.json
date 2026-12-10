@@ -1,0 +1,270 @@
+{
+  "bid_number": {
+    "value": "GEM/2026/B/8104097",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid Number: GEM/2026/B/8104097"
+      }
+    ]
+  },
+  "what_is_being_bought": {
+    "value": "4 drones with a payload for Kerala Fire & Rescue Services. The payload type is set in a separate spec document that is not part of this PDF.",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Drone with payload"
+      }
+    ],
+    "note": "Summary written from the item category; the keyword tag 'drone' was not trusted on its own. Note: payload type not stated in the PDF; a payload-drop drone would be outside Nurture's rules (P10)."
+  },
+  "buyer": {
+    "value": "Kerala / Home Department Kerala / Head Quarters",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Ministry/State Name Kerala"
+      },
+      {
+        "page": 1,
+        "quote": "Department Name Home Department Kerala"
+      },
+      {
+        "page": 1,
+        "quote": "Office Name Head Quarters"
+      }
+    ],
+    "note": "organisation is 'N/a', so the office name is added."
+  },
+  "bid_end": {
+    "value": "2026-10-19 11:00",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Bid End Date/Time 19-10-2026 11:00:00"
+      }
+    ],
+    "note": "OUT OF DATE: this date has passed (checked on 08 Dec 2026); the bid was published 03-10-2026 and may since have been extended or closed. GeM can auto-extend by 3 days up to 1 time(s) if too few bids arrive, and a corrigendum can change the date; check the live bid."
+  },
+  "quantity_or_contract_period": {
+    "value": 4,
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Total Quantity 4"
+      }
+    ]
+  },
+  "estimated_bid_value_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "The document does not state an estimated bid value."
+  },
+  "emd_amount_inr": {
+    "value": 100000,
+    "evidence": [
+      {
+        "page": 2,
+        "quote": "EMD Amount 100000"
+      }
+    ]
+  },
+  "nurture_emd_exempt": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+      }
+    ],
+    "note": "Nurture is a Udyam-registered micro enterprise and the manufacturer (OEM) of the drone it would offer. [P3, P5]"
+  },
+  "bidder_min_avg_turnover_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "No bidder turnover criterion in this document."
+  },
+  "oem_min_avg_turnover_inr": {
+    "value": null,
+    "evidence": [],
+    "note": "No OEM turnover criterion in this document."
+  },
+  "years_of_experience_required": {
+    "value": null,
+    "evidence": [],
+    "note": "No years-of-experience filter in the bid details."
+  },
+  "past_performance_percent": {
+    "value": null,
+    "evidence": [],
+    "note": "No past performance % in the bid details. Any value-based project experience rule is listed under knockout_conditions."
+  },
+  "mse_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "MSE Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "startup_exemption_experience_turnover": {
+    "value": "no",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Startup Relaxation for Years of Experience and Turnover No"
+      }
+    ]
+  },
+  "local_content_rule": {
+    "value": "Make in India purchase preference: no.",
+    "evidence": [
+      {
+        "page": 3,
+        "quote": "MII Purchase Preference No"
+      }
+    ]
+  },
+  "knockout_conditions": [
+    {
+      "condition": "Earnest money deposit (EMD) of ₹1 lakh",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "EMD Amount 100000"
+        },
+        {
+          "page": 3,
+          "quote": "Under MSE category, only manufacturers for goods and Service Providers for Services are eligible for exemption from EMD."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "EMD is ₹1 lakh, but Nurture is exempt: an MSE manufacturer of the offered goods. [P11, P3, P2]"
+    },
+    {
+      "condition": "Performance security (ePBG) of 5% of contract value",
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "ePBG Percentage(%) 5.00"
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "No estimated value given; using the usual 2-5% EMD rule the 5% guarantee would be about ₹1 lakh-₹2.50 lakh, within Nurture's ₹10 lakh limit. Estimate only. [P11]"
+    },
+    {
+      "condition": "Bid must be submitted before the bid end date",
+      "evidence": [
+        {
+          "page": 1,
+          "quote": "Bid End Date/Time 19-10-2026 11:00:00"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "The bid end date 19 Oct 2026 is before 08 Dec 2026, when this was checked. The bid may be closed, or extended by a corrigendum that is not in this PDF. Check the live bid on GeM. [P12]"
+    },
+    {
+      "condition": "Technical specification and/or extra buyer terms are in attachments that are not part of this PDF",
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "Buyer Specification Document"
+        },
+        {
+          "page": 4,
+          "quote": "Buyer uploaded ATC document Click here to view the file"
+        }
+      ],
+      "nurture_meets_it": "unclear",
+      "why": "Specs, scope or qualifying criteria in those files could add conditions this analysis cannot see. Download them from GeM before bidding. [P5, P8]"
+    },
+    {
+      "condition": "A sample must be provided for technical evaluation; no sample means disqualification",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "Failure to provide a sample for technical evaluation, disqualified the firm from the bid."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture makes its own drones (NA-S1) and can provide a sample. [P5]"
+    },
+    {
+      "condition": "Bidders from countries sharing a land border with India need registration with the Competent Authority",
+      "evidence": [
+        {
+          "page": 6,
+          "quote": "In terms of GeM GTC clause 26 regarding Restrictions on procurement from a bidder of a country which shares a land border with India, any bidder from a country which shares a land border with India will be eligible to bid in this tender only if the bidder is registered with the Competent Authority."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is an Indian company (Gurugram) with no Chinese parts. [P1, P6]"
+    },
+    {
+      "condition": "Imported products need the OEM or its authorised seller to have an office in India",
+      "evidence": [
+        {
+          "page": 4,
+          "quote": "OEM IMPORTED PRODUCTS: In case of imported products, OEM or Authorized Seller of OEM should have a registered office in India to provide after sales service support in India."
+        }
+      ],
+      "nurture_meets_it": "yes",
+      "why": "Nurture is the Indian OEM; only motors are imported (from Taiwan), the drone is made by Nurture. [P1, P5, P6]"
+    }
+  ],
+  "is_nurture_business": {
+    "value": "yes",
+    "evidence": [
+      {
+        "page": 1,
+        "quote": "Item Category Drone with payload"
+      }
+    ],
+    "note": "It is a drone purchase, which Nurture makes. [P5]"
+  },
+  "decision": "need_more_info",
+  "decision_reasons": [
+    {
+      "reason": "The bid end date 19 Oct 2026 is before 08 Dec 2026, when this was checked. The bid may be closed, or extended by a corrigendum that is not in this PDF. Check the live bid on GeM.",
+      "bid_evidence": [
+        {
+          "page": 1,
+          "quote": "Bid End Date/Time 19-10-2026 11:00:00"
+        }
+      ],
+      "profile_lines": [
+        "P12"
+      ]
+    },
+    {
+      "reason": "It is a drone purchase, which Nurture makes. Otherwise Nurture appears eligible on the conditions in this PDF.",
+      "bid_evidence": [
+        {
+          "page": 1,
+          "quote": "Item Category Drone with payload"
+        }
+      ],
+      "profile_lines": [
+        "P5"
+      ]
+    },
+    {
+      "reason": "Also open: Technical specification and/or extra buyer terms are in attachments that are not part of this PDF. Specs, scope or qualifying criteria in those files could add conditions this analysis cannot see. Download them from GeM before bidding.",
+      "bid_evidence": [
+        {
+          "page": 3,
+          "quote": "Buyer Specification Document"
+        },
+        {
+          "page": 4,
+          "quote": "Buyer uploaded ATC document Click here to view the file"
+        }
+      ],
+      "profile_lines": [
+        "P5",
+        "P8"
+      ]
+    }
+  ]
+}
